@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohsen Akhondi 👋
 
-**Computer Science Student & Front-End Developer**  
+**Computer Science Student & Full Stack Developer**  
 Building clean, dark-first, interactive web applications.
 
 </div>
