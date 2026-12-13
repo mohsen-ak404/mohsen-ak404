@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohsen Akhondi 👋
 
-**Computer Science Student & Full-Stack Web Developer**  
+**Computer Science Student & Web Developer**  
 Building minimalist, high-craft, and scalable web applications from UI to API.
 
 </div>
