@@ -9,7 +9,7 @@ Building clean, dark-first, interactive web applications.
 
 ---
 
-### 🛠️ Tech Stack
+###  🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
