@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mohsen Akhondi 👋
+# Hi, I'm Mohsen  👋
 
 **Computer Science Student & Web Developer**  
 Building minimalist, high-craft, and scalable web applications from UI to API.
